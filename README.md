@@ -11,9 +11,3 @@ brew install codegen
 brew update
 brew upgrade codegen
 ```
-
-## Uninstall
-```bash
-brew uninstall codegen
-brew untap KshitijKhandelwal-Github/tap
-```
